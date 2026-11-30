@@ -6,6 +6,7 @@ import {shortDuration, TradeAutopsyShort} from './compositions/TradeAutopsyShort
 import {BrandBanner} from './brand/BrandBanner';
 import {BrandLogo} from './brand/BrandLogo';
 import {EP01_DURATION, Ep01} from './episodes/ep01/Ep01';
+import {Ep01ThumbChallenger, Ep01ThumbMain} from './episodes/ep01/Thumbnails';
 import {loadStudioFonts} from './lib/fonts';
 import {FPS} from './theme/tokens';
 
@@ -24,5 +25,8 @@ export const Root: React.FC = () => (
 		{/* Channel art (stills): YouTube profile picture and banner */}
 		<Composition id="BrandLogo" component={BrandLogo} width={800} height={800} fps={FPS} durationInFrames={1} />
 		<Composition id="BrandBanner" component={BrandBanner} width={2560} height={1440} fps={FPS} durationInFrames={1} />
+		{/* ep01 thumbnails (stills): YouTube Test & Compare */}
+		<Composition id="Ep01ThumbMain" component={Ep01ThumbMain} width={1280} height={720} fps={FPS} durationInFrames={1} />
+		<Composition id="Ep01ThumbChallenger" component={Ep01ThumbChallenger} width={1280} height={720} fps={FPS} durationInFrames={1} />
 	</>
 );
