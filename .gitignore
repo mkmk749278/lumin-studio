@@ -32,3 +32,5 @@ episodes/*/assets/
 episodes/*/audio/
 .DS_Store
 .cache/
+# Opportunity Radar copies and the rclone cache (scripts/radar.sh)
+radar/

@@ -9,6 +9,7 @@ write the reason beside it.
 
 ## Every session
 1. Read this file, then the open episode's `episodes/<id>/brief.md` and its `handoff.md` if one exists.
+   **Read the Opportunity Radar at the start of every session** (owner, 12 DEC 2026: grow every day against the competition and the real world): `scripts/radar.sh pull` shows the COMMON section (all projects) and this channel's section from Drive `My Drive/Radar/` (Gemini's daily Doc, Claude's `where_we_are.md`, the daily `scorecard.csv`). Act on what fits, add a dated line under this project's notes in `radar/where_we_are.md`, then `scripts/radar.sh push`. Never write personal details there.
 2. **Work on `main`** (owner, 23 NOV 2026: "create main, work on that"). Commit and push at least every 30–45
    minutes and at each stage's end; every push to `main` is backed up to Drive by `drive-backup.yml`.
 3. Times told to the owner in chat are **IST** ("11:00 AM IST"; IST = UTC + 5:30). Files and on-screen dates
