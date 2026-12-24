@@ -4,36 +4,32 @@ Topic chosen by the owner, 24 DEC 2026: *"We no need to talk about profits and l
 trading etc."* This replaces the 30 NOV 2026 direction (no app promo in the first few videos) for this episode.
 
 ## Package
-- **Title:** `This App Trades Crypto Futures With Your Phone Off` (50 characters)
-- **Thumbnail:** `STILL TRADING` beside a phone with a dark screen.
+- **Title:** `How Lumin Works, a Crypto Futures App Explained` (47 characters)
+- **Thumbnail:** `SIGNAL TO ORDER` beside a phone with a dark screen and the order chain still lit.
 - **Challengers:**
+  - `This App Trades Crypto Futures With Your Phone Off` (50) · thumbnail `STILL TRADING` (stronger for people who have never heard of Lumin)
   - `Inside Lumin, a Crypto Futures Auto Trading App` (47) · thumbnail `FULL TOUR`
-  - `Crypto Futures Auto Trading Without Sharing Funds` (49) · thumbnail `YOUR KEYS`
-- **The promise in one sentence:** a full tour of Lumin, from a signal arriving to an order placed on your own exchange
-  account, including what keeps running when the phone is off.
+- **The promise in one sentence:** what Lumin is, how a signal is made, and the six steps from a signal to an order on
+  your own exchange account.
 
 ## Click-contract, 0:00–0:15
 First frame: a phone screen goes dark while an order timeline beside it keeps moving (signal, entry, stop, target).
-Sentence 1: *This phone is off, and its owner's trading plan is still running.* By 0:12: this is Lumin, and here is
-every screen, then how auto trading works.
+Sentence 1: *This phone is off. And the trading plan its owner set up is still running.* By 0:12: the app is Lumin, and
+here is what it does and how the automation places a trade.
 
 ## Thesis
 Auto trading is a chain of steps (signal, your filters, your size, the order, the stop and target, the log). The tour
 shows where the user controls each one.
 
-## Outline (about 4:00, about 600 words)
-| Time | Section | On screen |
-|---|---|---|
-| 0:00 | Phone off, plan running | dark phone + order timeline |
-| 0:15 | Desk and Alerts | Desk, market alerts on 15m / 1h / 4h |
-| 0:40 | Setups | one signal: direction, entry, stop, targets, the reason |
-| 1:10 | Markets | chart with Lumin's levels drawn; the "Lumin read" facts for both sides |
-| 1:35 | Three ways to use it | read it yourself · one tap (Assist) · hands-off (Auto) |
-| 2:00 | How auto trading works | the six-step chain, server to exchange |
-| 2:40 | Your controls | position size, leverage cap, open positions, pairs and strategies, on/off switch |
-| 3:10 | Your account stays yours | funds stay on the exchange; Binance keys that can withdraw are rejected |
-| 3:35 | Start on paper | simulated fills, no real orders |
-| 3:50 | Close | "This is Lumin Futures." · app link · last 15 s free of critical text |
+## Outline (narration in `script.md`; times are fixed after the audio)
+1. Cold open: phone off, plan running
+2. What Lumin is
+3. How a signal is made
+4. A quick tour of the five tabs
+5. How the automation works, in six steps: connect, limits, signal check, entry, stop and targets, record
+6. You stay in control: off switch, and read / one tap / hands-off
+7. Start on paper
+8. Close
 
 ## What we do not say
 - No profit, loss, win rate or track record, spoken or shown. No "earn", "passive income", "best" or "accurate".

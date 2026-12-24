@@ -15,3 +15,8 @@ id,claim,exact_figure,source,source_detail,verified,checked_on,notes
 14,New accounts get 3 days of live signals free,3 days,lumin-app lib/features/settings/settings_page.dart,"depends on the signals_paywall_start server setting",no,,read the live setting before using
 15,The activity list shows placed and skipped trades with the reason,,lumin-app lib/features/trade/trade_page.dart,NO TRADES YET card,yes,2026-12-24,from app copy; confirm on a real screen
 16,Works with Binance and CoinDCX,,lumin-app lib/features/settings/pages/trading_platform_page.dart,platform picker,no,,CoinDCX is behind a server switch; confirm it is on for users
+17,The engine watches the most traded Binance perpetual pairs,,360-v2 config/__init__.py,TOP50_FUTURES_COUNT (default 75) plus top movers,yes,2026-12-24,the count is not spoken; the server may override the default
+18,Candidates pass filters and many are never sent,,360-v2 CLAUDE.md,"scanner gate chain then router checks",yes,2026-12-24,"many" only; no figure
+19,Turning LIVE off stops new orders and leaves open trades open,,360-v2 src/execution/signal_dispatch.py,the mode is checked when a new signal is sent out,yes,2026-12-24,same wording as the app dialog in lumin-app PR 183
+20,Stop and target orders rest on the exchange,,360-v2 src/execution/order_placer.py,conditional orders on Binance,yes,2026-12-24,spoken about Binance; CoinDCX works differently
+21,The app is on Google Play,,lumin-app lib/features/install/install_banner.dart,store link org.luminapp.lumin,no,,open the public listing before the script is locked
