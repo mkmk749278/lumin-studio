@@ -1,0 +1,17 @@
+id,claim,exact_figure,source,source_detail,verified,checked_on,notes
+1,Five tabs,Desk / Setups / Markets / Execution / Account,lumin-app lib/app/nav_shell.dart,lines 62-66,yes,2026-12-24,in the code on main; the Play version is not confirmed
+2,Each signal shows direction with entry stop and target levels,entry / SL / TP,lumin-app lib/features/settings/pages/subscription_page.dart,tier table row "Live signals + entry / SL / TP",yes,2026-12-24,live signals need a plan
+3,Closed signals are free to see,,lumin-app lib/shared/entitlement_copy.dart,EntitlementCopy.free,yes,2026-12-24,"do not show results on screen"
+4,Market alerts,RSI extremes / divergence / volatility / support-resistance / volume on 15m 1h 4h,lumin-app lib/features/pulse/alerts_tab.dart,file header,yes,2026-12-24,informational; not trade signals
+5,Charts draw a signal's levels,entry / SL / TP,lumin-app lib/features/charts/chart_page.dart,file header,yes,2026-12-24,
+6,Lumin read lists facts for both sides and gives no verdict,,lumin-app lib/features/charts/pair_read_sheet.dart,file header,yes,2026-12-24,the checklist is part of the Signals plan
+7,Assist is one-tap and Auto is hands-off,,lumin-app lib/features/settings/pages/subscription_page.dart,tier table,yes,2026-12-24,
+8,Auto trading runs with the app closed or the phone off,,360-v2 src/execution/signal_dispatch.py,orders are placed by the server per user mode and tier,yes,2026-12-24,needs the server and exchange up; never say always or 24/7
+9,You set size leverage cap and open positions,leverage up to 30x; up to 10 positions,lumin-app lib/features/settings/pages/auto_trade_settings_page.dart,sliders,yes,2026-12-24,slider limits; server caps also apply
+10,You choose which pairs and strategies trade for you,,lumin-app lib/features/settings/pages/auto_trade_settings_page.dart,"section WHAT LIVE-TRADES FOR ME",yes,2026-12-24,
+11,Binance keys with withdrawal enabled are rejected,,360-v2 src/security/binance_connect_validator.py,WithdrawEnabledError,yes,2026-12-24,Binance only; CoinDCX cannot report it
+12,Lumin places a stop and target orders with a managed trade,,360-v2 src/execution/position_fsm.py,stop then targets after the entry fills; closes the trade if the stop is refused,yes,2026-12-24,say places; never guarantees
+13,Paper trading simulates fills with no real orders,,lumin-app lib/features/trade/trade_page.dart,"Engine simulates fills — no real orders",yes,2026-12-24,on live signals it needs the Signals plan
+14,New accounts get 3 days of live signals free,3 days,lumin-app lib/features/settings/settings_page.dart,"depends on the signals_paywall_start server setting",no,,read the live setting before using
+15,The activity list shows placed and skipped trades with the reason,,lumin-app lib/features/trade/trade_page.dart,NO TRADES YET card,yes,2026-12-24,from app copy; confirm on a real screen
+16,Works with Binance and CoinDCX,,lumin-app lib/features/settings/pages/trading_platform_page.dart,platform picker,no,,CoinDCX is behind a server switch; confirm it is on for users
