@@ -64,6 +64,9 @@ write the reason beside it.
   bash <(curl -fsSL https://raw.githubusercontent.com/mkmk749278/lumin-studio/main/scripts/termux_secrets.sh)
   ```
   The Modal pair comes from modal.com → Settings → API Tokens → New Token.
+- **One Google sign-in on the phone (owner, 26 DEC 2026: "permanent, seamless").** The one command above is only for the repo secrets. Any phone job or script uses the rclone remote `creator` with this project's
+  folder id (`creator,root_folder_id=<id>:`). **Never ask the owner to run `rclone config reconnect` or `create`,** and never give a script its own remote. If a job
+  says Drive did not answer, read `Studio-Queue/worker/status.txt` first: the worker keeps the job and sends it again when Drive is back.
 - `modal.yml` (by hand): the runner only orchestrates; the compute is on Modal. `task: enhance` runs Resemble
   Enhance on T4 GPUs (`modal_gpu.py`), every block in parallel; `task: render` runs `modal_render.py` (the 4K master
   path). The session starts these with the GitHub tools and reads the results from Drive.
